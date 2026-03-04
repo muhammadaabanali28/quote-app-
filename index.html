@@ -2,23 +2,26 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <title>Luxury Quote App</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Quote App</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-      <div class="container">
-    <h1>Quote App 🔥</h1>
 
-    <div class="form">
-      <input type="text" id="quoteText" placeholder="Enter Quote">
-      <input type="text" id="quoteAuthor" placeholder="Author">
-      <button onclick="addQuote()">Add Quotes</button>
+<div class="main-wrapper">
+    <div class="container">
+        <h1>✨ Luxury Quote Vault</h1>
+
+        <div class="form">
+            <input type="text" id="quoteText" placeholder="Write your powerful quote...">
+            <input type="text" id="quoteAuthor" placeholder="Author name">
+            <button onclick="addQuote()">Add Quote</button>
+        </div>
+
+        <div id="quotesContainer" class="quotes"></div>
     </div>
+</div>
 
-    <div id="quotesContainer" class="quotes"></div>
-
-  </div>
-    <script src="script.js" type="module"></script>
+<script src="script.js" type="module"></script>
 </body>
 </html>
